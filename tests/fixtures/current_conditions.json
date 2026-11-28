@@ -1,0 +1,21 @@
+{
+  "data": {
+    "did": "001D0A000000",
+    "ts": 0,
+    "conditions": [
+      {
+        "lsid": 1, "data_structure_type": 1, "txid": 1, "rx_state": 0,
+        "temp": 68.2, "hum": 82.4, "dew_point": 62.5,
+        "wind_speed_last": 3.0, "wind_dir_last": 180,
+        "wind_speed_avg_last_10_min": 4.0, "wind_speed_hi_last_10_min": 8.8,
+        "rain_size": 2, "rain_rate_last": 0, "rain_rate_hi": 0,
+        "rainfall_last_15_min": 0, "rainfall_last_60_min": 0,
+        "rainfall_last_24_hr": 18, "rainfall_daily": 0,
+        "rainfall_monthly": 120, "rainfall_year": 900
+      },
+      {"lsid": 2, "data_structure_type": 4, "temp_in": 75.1, "hum_in": 50.0},
+      {"lsid": 3, "data_structure_type": 3, "bar_sea_level": 30.0}
+    ]
+  },
+  "error": null
+}

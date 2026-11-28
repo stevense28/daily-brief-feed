@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-01",
+  "weather_stale": false,
+  "daily": {
+    "irrigation": [
+      {
+        "tree_id": 1,
+        "name": "Tree Name Alpha",
+        "dose_litres": 40
+      },
+      {
+        "tree_id": 2,
+        "name": "Tree Name Bravo",
+        "dose_litres": 40
+      },
+      {
+        "tree_id": 3,
+        "name": "Tree Name Charlie",
+        "dose_litres": 40
+      },
+      {
+        "tree_id": 8,
+        "name": "Hedge Tree Name",
+        "dose_litres": 80
+      }
+    ],
+    "spray": [
+      {
+        "tree_id": 1,
+        "name": "Tree Name Alpha",
+        "product": "product-a",
+        "open": true
+      },
+      {
+        "tree_id": 1,
+        "name": "Tree Name Alpha",
+        "product": "product-a",
+        "open": true
+      },
+      {
+        "tree_id": 2,
+        "name": "Tree Name Bravo",
+        "product": "product-a",
+        "open": true
+      },
+      {
+        "tree_id": 3,
+        "name": "Tree Name Charlie",
+        "product": "product-a",
+        "open": false
+      },
+      {
+        "tree_id": 4,
+        "name": "Tree Name Delta",
+        "product": "product-b",
+        "open": true
+      },
+      {
+        "tree_id": 8,
+        "name": "Hedge Tree Name",
+        "product": "product-a",
+        "open": true
+      },
+      {
+        "tree_id": 8,
+        "name": "Hedge Tree Name",
+        "product": "product-b",
+        "open": false
+      }
+    ]
+  },
+  "monthly": {
+    "fert_counts": {
+      "due": 4,
+      "done": 1,
+      "stage_blocked": 1,
+      "nothing": 0,
+      "overdue": 1,
+      "total": 6
+    },
+    "fertilisation": [
+      {
+        "tree_id": 1,
+        "name": "Tree Name Alpha",
+        "state": "due",
+        "weather_gate": {
+          "ok": true
+        },
+        "also_due": {
+          "product": "feed-x"
+        }
+      },
+      {
+        "tree_id": 2,
+        "name": "Tree Name Bravo",
+        "state": "due",
+        "weather_gate": {
+          "ok": true
+        }
+      },
+      {
+        "tree_id": 3,
+        "name": "Tree Name Charlie",
+        "state": "overdue",
+        "weather_gate": {
+          "ok": false,
+          "reason": "rain"
+        }
+      },
+      {
+        "tree_id": 8,
+        "name": "Hedge Tree Name",
+        "state": "due",
+        "weather_gate": {
+          "ok": false,
+          "reason": "rain"
+        }
+      },
+      {
+        "tree_id": 5,
+        "name": "Tree Name Echo",
+        "state": "done"
+      },
+      {
+        "tree_id": 6,
+        "name": "Tree Name Foxtrot",
+        "state": "stage_blocked"
+      }
+    ],
+    "pruning": [
+      {
+        "tree_id": 2,
+        "name": "Tree Name Bravo",
+        "weather_gate": {
+          "ok": true,
+          "note": "gate note"
+        }
+      },
+      {
+        "tree_id": 5,
+        "name": "Tree Name Echo",
+        "weather_gate": {
+          "ok": false,
+          "note": "gate note"
+        }
+      },
+      {
+        "tree_id": 8,
+        "name": "Hedge Tree Name",
+        "weather_gate": {
+          "ok": false,
+          "note": "gate note"
+        }
+      }
+    ],
+    "spray_season": [
+      {
+        "product": "product-a",
+        "window": "Somewhere Farm"
+      }
+    ]
+  }
+}
