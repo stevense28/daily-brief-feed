@@ -1,13 +1,13 @@
 {
   "date": "2026-11-29",
-  "generated": "2026-11-29T05:13:31-03:00",
+  "generated": "2026-11-29T05:44:24-03:00",
   "weather_status": "unavailable",
   "orchard_status": "ok",
   "weather": {
     "reason": "unreachable"
   },
   "orchard": {
-    "read_at": "2026-11-29T05:13:31-03:00",
+    "read_at": "2026-11-29T05:44:24-03:00",
     "weather_stale": false,
     "jobs": [
       {
