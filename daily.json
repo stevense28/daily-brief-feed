@@ -1,33 +1,21 @@
 {
-  "date": "2026-11-30",
-  "generated": "2026-11-30T07:00:06-03:00",
+  "date": "2026-12-01",
+  "generated": "2026-12-01T05:02:10-03:00",
   "weather_status": "ok",
   "orchard_status": "ok",
   "weather": {
-    "read_at": "2026-11-30T07:00:06-03:00",
-    "rain_since_midnight_mm": 0.0,
-    "rain_24hr_mm": 0.8,
+    "read_at": "2026-12-01T05:02:10-03:00",
+    "rain_since_midnight_mm": 1.3,
+    "rain_24hr_mm": 80.5,
     "raining_now": false,
-    "humidity_pct": 92,
-    "wind_avg_10min_kmh": 1.4,
-    "wind_gust_10min_kmh": 6.1
+    "humidity_pct": 96,
+    "wind_avg_10min_kmh": 0.8,
+    "wind_gust_10min_kmh": 3.4
   },
   "orchard": {
-    "read_at": "2026-11-30T07:00:06-03:00",
+    "read_at": "2026-12-01T05:02:10-03:00",
     "weather_stale": false,
     "jobs": [
-      {
-        "type": "water",
-        "target": "trees",
-        "trees": 11,
-        "litres": 57
-      },
-      {
-        "type": "spray",
-        "target": "trees",
-        "trees": 1,
-        "product": "Neem Oil"
-      },
       {
         "type": "spray",
         "target": "trees",
@@ -37,14 +25,21 @@
       {
         "type": "feed",
         "target": "trees",
-        "trees_due": 20,
-        "trees_ready": 20
+        "trees_due": 37,
+        "trees_ready": 37
       },
       {
         "type": "prune",
         "target": "trees",
         "trees": 1,
-        "trees_ready": 1
+        "trees_ready": 0,
+        "held": "weather gate"
+      },
+      {
+        "type": "feed",
+        "target": "hedge",
+        "big": true,
+        "ready": true
       }
     ]
   }
