@@ -1,10 +1,10 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T05:11:55-03:00",
+  "generated": "2026-12-02T05:20:06-03:00",
   "weather_status": "ok",
   "orchard_status": "ok",
   "weather": {
-    "read_at": "2026-12-02T05:11:55-03:00",
+    "read_at": "2026-12-02T05:20:06-03:00",
     "rain_since_midnight_mm": 0.0,
     "rain_24hr_mm": 0.0,
     "raining_now": false,
@@ -13,7 +13,7 @@
     "wind_gust_10min_kmh": 0.0
   },
   "orchard": {
-    "read_at": "2026-12-02T05:11:55-03:00",
+    "read_at": "2026-12-02T05:20:06-03:00",
     "weather_stale": false,
     "jobs": [
       {
