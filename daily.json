@@ -1,20 +1,20 @@
 {
   "date": "2026-12-06",
-  "generated": "2026-12-06T06:21:18-03:00",
+  "generated": "2026-12-06T06:40:06-03:00",
   "weather_status": "ok",
   "orchard_status": "ok",
   "weather": {
-    "read_at": "2026-12-06T06:21:18-03:00",
-    "rain_since_midnight_mm": 1.5,
-    "rain_24hr_mm": 47.8,
+    "read_at": "2026-12-06T06:40:06-03:00",
+    "rain_since_midnight_mm": 1.8,
+    "rain_24hr_mm": 48.0,
     "raining_now": true,
     "humidity_pct": 96,
-    "wind_avg_10min_kmh": 3.8,
-    "wind_gust_10min_kmh": 10.6
+    "wind_avg_10min_kmh": 4.2,
+    "wind_gust_10min_kmh": 9.8
   },
   "orchard": {
-    "read_at": "2026-12-06T06:21:18-03:00",
-    "weather_stale": true,
+    "read_at": "2026-12-06T06:40:06-03:00",
+    "weather_stale": false,
     "jobs": [
       {
         "type": "spray",
