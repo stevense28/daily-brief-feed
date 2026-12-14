@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-13",
-  "generated": "2026-12-13T07:00:04-03:00",
+  "date": "2026-12-14",
+  "generated": "2026-12-14T05:02:12-03:00",
   "weather_status": "ok",
   "orchard_status": "ok",
   "weather": {
-    "read_at": "2026-12-13T07:00:04-03:00",
+    "read_at": "2026-12-14T05:02:12-03:00",
     "rain_since_midnight_mm": 0.0,
     "rain_24hr_mm": 0.0,
     "raining_now": false,
-    "humidity_pct": 87,
-    "wind_avg_10min_kmh": 0.0,
-    "wind_gust_10min_kmh": 0.0
+    "humidity_pct": 95,
+    "wind_avg_10min_kmh": 0.9,
+    "wind_gust_10min_kmh": 3.2
   },
   "orchard": {
-    "read_at": "2026-12-13T06:00:05-03:00",
-    "weather_stale": false,
+    "read_at": "2026-12-14T05:02:12-03:00",
+    "weather_stale": true,
     "jobs": [
       {
         "type": "water",
         "target": "trees",
-        "trees": 9,
-        "litres": 35
+        "trees": 22,
+        "litres": 116
       },
       {
         "type": "spray",
@@ -31,8 +31,8 @@
       {
         "type": "feed",
         "target": "trees",
-        "trees_due": 23,
-        "trees_ready": 23
+        "trees_due": 22,
+        "trees_ready": 22
       },
       {
         "type": "prune",
