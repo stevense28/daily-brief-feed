@@ -1,19 +1,19 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T05:33:44-03:00",
+  "generated": "2026-12-22T06:02:03-03:00",
   "weather_status": "ok",
   "orchard_status": "ok",
   "weather": {
-    "read_at": "2026-12-22T05:33:44-03:00",
+    "read_at": "2026-12-22T06:02:03-03:00",
     "rain_since_midnight_mm": 0.0,
     "rain_24hr_mm": 37.3,
     "raining_now": false,
     "humidity_pct": 95,
-    "wind_avg_10min_kmh": 0.4,
+    "wind_avg_10min_kmh": 0.3,
     "wind_gust_10min_kmh": 3.2
   },
   "orchard": {
-    "read_at": "2026-12-22T05:33:44-03:00",
+    "read_at": "2026-12-22T06:02:03-03:00",
     "weather_stale": false,
     "jobs": [
       {
@@ -25,7 +25,19 @@
       {
         "type": "spray",
         "target": "trees",
-        "trees": 1,
+        "trees": 7,
+        "product": "Bordeaux Mixture"
+      },
+      {
+        "type": "spray",
+        "target": "trees",
+        "trees": 2,
+        "product": "Neem Oil"
+      },
+      {
+        "type": "spray",
+        "target": "trees",
+        "trees": 2,
         "product": "Potassium Soap"
       },
       {
@@ -39,6 +51,12 @@
         "target": "trees",
         "trees": 1,
         "trees_ready": 1
+      },
+      {
+        "type": "spray",
+        "target": "hedge",
+        "big": true,
+        "product": "Bordeaux Mixture"
       },
       {
         "type": "feed",
