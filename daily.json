@@ -1,19 +1,19 @@
 {
   "date": "2026-12-23",
-  "generated": "2026-12-23T06:40:04-03:00",
+  "generated": "2026-12-23T07:00:06-03:00",
   "weather_status": "ok",
   "orchard_status": "ok",
   "weather": {
-    "read_at": "2026-12-23T06:40:04-03:00",
+    "read_at": "2026-12-23T07:00:06-03:00",
     "rain_since_midnight_mm": 0.0,
     "rain_24hr_mm": 0.0,
     "raining_now": false,
-    "humidity_pct": 89,
-    "wind_avg_10min_kmh": 3.5,
-    "wind_gust_10min_kmh": 7.1
+    "humidity_pct": 88,
+    "wind_avg_10min_kmh": 4.5,
+    "wind_gust_10min_kmh": 11.9
   },
   "orchard": {
-    "read_at": "2026-12-23T06:40:04-03:00",
+    "read_at": "2026-12-23T07:00:06-03:00",
     "weather_stale": false,
     "jobs": [
       {
