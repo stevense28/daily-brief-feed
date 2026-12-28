@@ -1,32 +1,38 @@
 {
-  "date": "2026-12-27",
-  "generated": "2026-12-27T07:00:04-03:00",
+  "date": "2026-12-28",
+  "generated": "2026-12-28T05:08:45-03:00",
   "weather_status": "ok",
   "orchard_status": "ok",
   "weather": {
-    "read_at": "2026-12-27T07:00:04-03:00",
+    "read_at": "2026-12-28T05:08:45-03:00",
     "rain_since_midnight_mm": 0.0,
-    "rain_24hr_mm": 0.0,
+    "rain_24hr_mm": 14.2,
     "raining_now": false,
-    "humidity_pct": 69,
-    "wind_avg_10min_kmh": 1.1,
-    "wind_gust_10min_kmh": 4.7
+    "humidity_pct": 94,
+    "wind_avg_10min_kmh": 0.4,
+    "wind_gust_10min_kmh": 3.2
   },
   "orchard": {
-    "read_at": "2026-12-27T07:00:04-03:00",
+    "read_at": "2026-12-28T05:08:45-03:00",
     "weather_stale": false,
     "jobs": [
       {
         "type": "water",
         "target": "trees",
-        "trees": 18,
-        "litres": 73
+        "trees": 10,
+        "litres": 20
+      },
+      {
+        "type": "spray",
+        "target": "trees",
+        "trees": 11,
+        "product": "Bordeaux Mixture"
       },
       {
         "type": "feed",
         "target": "trees",
-        "trees_due": 38,
-        "trees_ready": 38
+        "trees_due": 25,
+        "trees_ready": 25
       },
       {
         "type": "prune",
@@ -35,10 +41,10 @@
         "trees_ready": 1
       },
       {
-        "type": "feed",
+        "type": "spray",
         "target": "hedge",
         "big": true,
-        "ready": true
+        "product": "Bordeaux Mixture"
       }
     ]
   }
